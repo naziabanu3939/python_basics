@@ -17,3 +17,10 @@ print(fact(x))
 # test taking input
 str1= str(input())
 print(str1)
+
+#string split
+values=raw_input()
+l=values.split(",")
+t=tuple(l)
+print(l)
+print(t)
